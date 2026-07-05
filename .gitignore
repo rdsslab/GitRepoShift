@@ -1,0 +1,21 @@
+# RepoShift Ignored Files
+
+# Credentials and Configuration
+config.json
+
+# Cache and Status files
+repos.json
+migration_status.json
+
+# Temporary directories used during cloning/mirroring
+temp_mirror/
+temp_dest/
+temp_readme/
+
+# Node.js dependencies (if any)
+node_modules/
+package-lock.json
+
+# System Files
+.DS_Store
+Thumbs.db

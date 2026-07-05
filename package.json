@@ -1,0 +1,19 @@
+{
+  "name": "reposhift",
+  "version": "1.0.0",
+  "description": "Herramienta de migración masiva y segura de repositorios de GitHub",
+  "type": "module",
+  "main": "migrate.js",
+  "scripts": {
+    "start": "node migrate.js"
+  },
+  "keywords": [
+    "github",
+    "git",
+    "migration",
+    "mirror",
+    "backup"
+  ],
+  "author": "",
+  "license": "ISC"
+}
