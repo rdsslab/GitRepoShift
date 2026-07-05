@@ -301,7 +301,8 @@ async function loadOrFetchRepos(sourceUser) {
  */
 function runCommand(cmd, args, cwd = process.cwd(), silent = true) {
   return new Promise((resolve, reject) => {
-    const proc = spawn(cmd, args, { cwd, shell: true });
+    // Desactivamos shell: true para evitar problemas de escape de argumentos (como mensajes de commit con espacios) en Windows
+    const proc = spawn(cmd, args, { cwd, shell: false });
     let stdout = '';
     let stderr = '';
 
